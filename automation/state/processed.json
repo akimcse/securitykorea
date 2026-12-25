@@ -17,6 +17,18 @@
       "solution": "agent-365",
       "processed_at": "2026-06-14T02:12:52.803906+00:00",
       "post_path": "_posts/2026-06-04-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems.md"
+    },
+    "https://www.microsoft.com/en-us/security/blog/?p=151623": {
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "solution": "agent-365",
+      "processed_at": "2026-12-25T03:37:11.056083+00:00",
+      "post_path": "_posts/2026-12-23-behind-the-prompts-what-agentic-attackers-own-conversations-.md"
+    },
+    "https://www.microsoft.com/en-us/security/blog/?p=151350": {
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "solution": "agent-365",
+      "processed_at": "2026-12-25T03:37:11.056964+00:00",
+      "post_path": "_posts/2026-12-17-how-project-hyenas-found-a-missing-reference-in-ksmbd.md"
     }
   }
 }
